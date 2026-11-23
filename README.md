@@ -47,6 +47,9 @@
 - [cursor/plugins](https://github.com/cursor/plugins) — Cursor 官方插件规范与正式插件仓库，可在 Customize / Marketplace 安装。
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 给编程智能体用的编辑级示意图技能，可从自然语言或 draw.io / Mermaid 等源文件出图。
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) — 开源 CI/CD 可靠性代理，读取失败构建并给出供审查的修复；目前为 Public Alpha。
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — 在自己的电脑上驱动已登录的 Claude Code、Codex 等，并用桌面/网页/手机控制；MIT。
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — 给智能体用的浏览器命令行，先 snapshot 再对元素引用操作；Apache-2.0。
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — 先记录原程序行为，再让编程助手一段段改写成 Rust 并对照记录；MIT。
 
 ## Agent 框架
 
@@ -90,6 +93,7 @@
 - [huggingface/diffusers](https://github.com/huggingface/diffusers) — Hugging Face 的扩散模型库，支持图像、视频和音频生成。
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) — 把 PDF 和图片转成结构化文字的 OCR 工具箱。最近一次推送在 2026-09（核查时仍未 archive）。
 - [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) — 开源 AI 视频剪辑桌面工具，可贴链接在本地生成短视频、字幕、封面和发布文案。
+- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — 给编程助手用的本地 FFmpeg 剪辑技能，42 个工具，不走云、不用 Key；MIT。
 
 本分类目前偏图像与文档；本次未把尚未单独核验的视频生成仓库写进来，避免列入无法确认状态的项目。
 
@@ -187,6 +191,8 @@
 - `Aider-AI/aider` 存在且未归档，但最近推送为 2026-05-22，偏旧，本次暂不放入「活跃维护」主清单。
 - `FlowiseAI/Flowise` 在检索结果中显示 **archived**，不收录。
 - 部分 2026 年新出现的超高 Star「agent harness」仓库存在刷星风险，即使数字很高也未收入。
+
+今日（2026-11-23）增补 pingdotgg/t3code、vercel-labs/agent-browser（编程助手）。星数以北京时间 2026-11-23 约 07:05 GitHub API 为准：T3 Code 71,502，agent-browser 53,410。二者当天不在 GitHub Daily Trending 前排。并补入 erkamyaman/rust-anything（编程助手，7,382 星，北京时间 2026-11-22 约 07:20 API）与 kajisho5/ffmpeg-skill（图像 / 视频 / 文档识别，9,254 星，同次核查）。历史表中其余行的星数仍以原先核查日为准。
 
 ---
 
