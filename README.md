@@ -50,6 +50,7 @@
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — 在自己的电脑上驱动已登录的 Claude Code、Codex 等，并用桌面/网页/手机控制；MIT。
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — 给智能体用的浏览器命令行，先 snapshot 再对元素引用操作；Apache-2.0。
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — 先记录原程序行为，再让编程助手一段段改写成 Rust 并对照记录；MIT。
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — 给编程助手做跨会话记忆，默认写在本机 ~/.claude-mem；Apache-2.0。
 
 ## Agent 框架
 
@@ -114,6 +115,7 @@
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 把网页转成可供 LLM 使用的结构化数据。
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) — 面向 AI 的网页抓取与内容提取工具。
 - [dream-num/univer](https://github.com/dream-num/univer) — Apache-2.0 的开源 Office SDK：把表格/文档嵌进自己的产品，Facade API 可供应用或 Agent 读写单元格并读取公式重算结果。
+- [meta/astryx](https://github.com/meta/astryx) — Meta 开源的设计系统，人和智能体可按同一套 CLI 与文档使用；MIT，目前 Beta。
 
 ---
 
@@ -195,5 +197,7 @@
 今日（2026-11-23）增补 pingdotgg/t3code、vercel-labs/agent-browser（编程助手）。星数以北京时间 2026-11-23 约 07:05 GitHub API 为准：T3 Code 71,502，agent-browser 53,410。二者当天不在 GitHub Daily Trending 前排。并补入 erkamyaman/rust-anything（编程助手，7,382 星，北京时间 2026-11-22 约 07:20 API）与 kajisho5/ffmpeg-skill（图像 / 视频 / 文档识别，9,254 星，同次核查）。历史表中其余行的星数仍以原先核查日为准。
 
 ---
+
+今日（2026-11-24）增补 thedotmack/claude-mem（编程助手）和 meta/astryx（效率工具）。星数以北京时间 2026-11-24 约 07:08 GitHub API 为准：Claude-Mem 119,317，Astryx 32,555。二者当天不在 GitHub Daily Trending 前排。历史表中其余行的星数仍以原先核查日为准。
 
 更多每日 AI 资讯见「财宝ai资讯（AI直冲）」：https://www.aizc.club/blog
