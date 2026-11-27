@@ -51,6 +51,7 @@
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — 给智能体用的浏览器命令行，先 snapshot 再对元素引用操作；Apache-2.0。
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — 先记录原程序行为，再让编程助手一段段改写成 Rust 并对照记录；MIT。
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — 给编程助手做跨会话记忆，默认写在本机 ~/.claude-mem；Apache-2.0。
+- [stablyai/orca](https://github.com/stablyai/orca) — 开源代理编排工具，可用自己已有的 Claude Code、Codex 等订阅，在桌面、手机和远程环境里跑一组机器人；MIT。
 
 ## Agent 框架
 
@@ -116,6 +117,9 @@
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) — 面向 AI 的网页抓取与内容提取工具。
 - [dream-num/univer](https://github.com/dream-num/univer) — Apache-2.0 的开源 Office SDK：把表格/文档嵌进自己的产品，Facade API 可供应用或 Agent 读写单元格并读取公式重算结果。
 - [meta/astryx](https://github.com/meta/astryx) — Meta 开源的设计系统，人和智能体可按同一套 CLI 与文档使用；MIT，目前 Beta。
+- [n8n-io/nod](https://github.com/n8n-io/nod) — n8n 开源的个人电脑代理，可在真实网站上操作，行动前先征求确认；Apache-2.0，研究预览。
+- [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) — 开源团队工作台，一个智能体执行、另一个验收，最终由人确认；MIT，公开测试。
+- [heydamir/unslop](https://github.com/heydamir/unslop) — 给 Claude Code、Codex 和 Antigravity 用的技能，把带有明显 AI 痕迹的界面改成更有设计方向的样子；CC BY 4.0。
 
 ---
 
@@ -199,5 +203,9 @@
 ---
 
 今日（2026-11-24）增补 thedotmack/claude-mem（编程助手）和 meta/astryx（效率工具）。星数以北京时间 2026-11-24 约 07:08 GitHub API 为准：Claude-Mem 119,317，Astryx 32,555。二者当天不在 GitHub Daily Trending 前排。历史表中其余行的星数仍以原先核查日为准。
+
+今日（2026-11-26）增补 n8n-io/nod 与 mdiri-ai/SoduWork（效率工具）。星数以北京时间 2026-11-26 约 07:05 GitHub API 为准：Nod 3,556，SoduWork 8,116。二者均为研究预览/公开测试，星数按原数记录。历史表中其余行的星数仍以原先核查日为准。
+
+今日（2026-11-27）增补 stablyai/orca（编程助手）与 heydamir/unslop（效率工具），并补入昨日已写好但未提交的 n8n-io/nod 与 mdiri-ai/SoduWork。星数以北京时间 2026-11-27 约 07:20 GitHub API 为准：Orca 140,315，Unslop 22,197；Nod 与 SoduWork 仍用 11-26 07:05 的数字。历史表中其余行的星数仍以原先核查日为准。
 
 更多每日 AI 资讯见「财宝ai资讯（AI直冲）」：https://www.aizc.club/blog
