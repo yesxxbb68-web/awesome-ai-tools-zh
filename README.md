@@ -52,6 +52,7 @@
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — 先记录原程序行为，再让编程助手一段段改写成 Rust 并对照记录；MIT。
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — 给编程助手做跨会话记忆，默认写在本机 ~/.claude-mem；Apache-2.0。
 - [stablyai/orca](https://github.com/stablyai/orca) — 开源代理编排工具，可用自己已有的 Claude Code、Codex 等订阅，在桌面、手机和远程环境里跑一组机器人；MIT。
+- [DIYgod/pinky](https://github.com/DIYgod/pinky) — 在人在回路的前提下，让编程代理操作你自己的 iPhone 或安卓手机；Apache-2.0。
 
 ## Agent 框架
 
@@ -64,6 +65,7 @@
 - [huggingface/smolagents](https://github.com/huggingface/smolagents) — Hugging Face 的轻量智能体库，强调用代码完成推理步骤。
 - [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — 英伟达开源的 Agent Skill 评测框架：可先做无需 API Key 的静态质量检查，再按需做去重和带沙箱的实测。
 - [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) — Google Cloud AI Research 开源的多智能体框架：把研究想法和实验记录整理成可投稿的 LaTeX 论文。
+- [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) — LangChain 开源的长任务智能体挽具，默认带子代理、文件系统、上下文管理和人在回路，建立在 LangGraph 之上；MIT。
 
 ## 本地大模型
 
@@ -96,8 +98,9 @@
 - [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) — 把 PDF 和图片转成结构化文字的 OCR 工具箱。最近一次推送在 2026-09（核查时仍未 archive）。
 - [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) — 开源 AI 视频剪辑桌面工具，可贴链接在本地生成短视频、字幕、封面和发布文案。
 - [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — 给编程助手用的本地 FFmpeg 剪辑技能，42 个工具，不走云、不用 Key；MIT。
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — HeyGen 开源的 AI 视频编辑器，可用 Studio 或编程代理技能，把 HTML/CSS/JS 和素材渲成确定性 MP4；Apache-2.0。
 
-本分类目前偏图像与文档；本次未把尚未单独核验的视频生成仓库写进来，避免列入无法确认状态的项目。
+本分类已核验并收录 heygen-com/hyperframes；其他尚未单独核验的视频生成仓库仍不列入。
 
 ## 语音
 
@@ -120,6 +123,7 @@
 - [n8n-io/nod](https://github.com/n8n-io/nod) — n8n 开源的个人电脑代理，可在真实网站上操作，行动前先征求确认；Apache-2.0，研究预览。
 - [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) — 开源团队工作台，一个智能体执行、另一个验收，最终由人确认；MIT，公开测试。
 - [heydamir/unslop](https://github.com/heydamir/unslop) — 给 Claude Code、Codex 和 Antigravity 用的技能，把带有明显 AI 痕迹的界面改成更有设计方向的样子；CC BY 4.0。
+- [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) — 在本机录麦克风和通话声音、本地转写和写纪要的开源会议笔记工具，不必让机器人进会；MIT。
 
 ---
 
@@ -207,5 +211,7 @@
 今日（2026-11-26）增补 n8n-io/nod 与 mdiri-ai/SoduWork（效率工具）。星数以北京时间 2026-11-26 约 07:05 GitHub API 为准：Nod 3,556，SoduWork 8,116。二者均为研究预览/公开测试，星数按原数记录。历史表中其余行的星数仍以原先核查日为准。
 
 今日（2026-11-27）增补 stablyai/orca（编程助手）与 heydamir/unslop（效率工具），并补入昨日已写好但未提交的 n8n-io/nod 与 mdiri-ai/SoduWork。星数以北京时间 2026-11-27 约 07:20 GitHub API 为准：Orca 140,315，Unslop 22,197；Nod 与 SoduWork 仍用 11-26 07:05 的数字。历史表中其余行的星数仍以原先核查日为准。
+
+今日（2026-11-29）增补 FrigadeHQ/yogurt（效率工具）与 DIYgod/pinky（编程助手），并补入 11-28 已写好但因 9 点批次未跑而未提交的 heygen-com/hyperframes（图像 / 视频）与 langchain-ai/deepagents（Agent 框架）。星数以北京时间 2026-11-29 约 09:05 GitHub API 为准：Yogurt 3,835，Pinky 2,869，HyperFrames 92,108，Deep Agents 31,659。清单正文不写入星数。历史表中其余行的星数仍以原先核查日为准。
 
 更多每日 AI 资讯见「财宝ai资讯（AI直冲）」：https://www.aizc.club/blog
