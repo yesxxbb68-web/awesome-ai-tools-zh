@@ -55,6 +55,7 @@
 - [DIYgod/pinky](https://github.com/DIYgod/pinky) — 在人在回路的前提下，让编程代理操作你自己的 iPhone 或安卓手机；Apache-2.0。
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — 把现有软件包成可供智能体调用的命令行，并提供 CLI-Hub 注册表；Apache-2.0。
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — 用本机已有的 Claude、Codex 或 Grok 命令行，在本地聊天界面里管理一队代理；Apache-2.0。
+- [NVIDIA/skills](https://github.com/NVIDIA/skills) — 英伟达官方核实过的智能体技能和插件，可接到常见编程助手以调用 CUDA-X、cuOpt 等工作流；Apache-2.0 与 CC-BY-4.0。
 
 ## Agent 框架
 
@@ -69,6 +70,7 @@
 - [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) — Google Cloud AI Research 开源的多智能体框架：把研究想法和实验记录整理成可投稿的 LaTeX 论文。
 - [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) — LangChain 开源的长任务智能体挽具，默认带子代理、文件系统、上下文管理和人在回路，建立在 LangGraph 之上；MIT。
 - [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — 开源协议 AG-UI：用双向事件流让智能体直接连到应用界面，不必为每个前端单独接线；MIT。
+- [ai-openshell/openshell](https://github.com/ai-openshell/openshell) — 面向自主智能体的开源运行时，在沙箱外执行文件、系统调用和网络策略；现为 CNCF 沙箱项目，Apache-2.0。
 
 ## 本地大模型
 
