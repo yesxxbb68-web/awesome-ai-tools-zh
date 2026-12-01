@@ -53,6 +53,8 @@
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — 给编程助手做跨会话记忆，默认写在本机 ~/.claude-mem；Apache-2.0。
 - [stablyai/orca](https://github.com/stablyai/orca) — 开源代理编排工具，可用自己已有的 Claude Code、Codex 等订阅，在桌面、手机和远程环境里跑一组机器人；MIT。
 - [DIYgod/pinky](https://github.com/DIYgod/pinky) — 在人在回路的前提下，让编程代理操作你自己的 iPhone 或安卓手机；Apache-2.0。
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — 把现有软件包成可供智能体调用的命令行，并提供 CLI-Hub 注册表；Apache-2.0。
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — 用本机已有的 Claude、Codex 或 Grok 命令行，在本地聊天界面里管理一队代理；Apache-2.0。
 
 ## Agent 框架
 
@@ -66,6 +68,7 @@
 - [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — 英伟达开源的 Agent Skill 评测框架：可先做无需 API Key 的静态质量检查，再按需做去重和带沙箱的实测。
 - [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) — Google Cloud AI Research 开源的多智能体框架：把研究想法和实验记录整理成可投稿的 LaTeX 论文。
 - [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) — LangChain 开源的长任务智能体挽具，默认带子代理、文件系统、上下文管理和人在回路，建立在 LangGraph 之上；MIT。
+- [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — 开源协议 AG-UI：用双向事件流让智能体直接连到应用界面，不必为每个前端单独接线；MIT。
 
 ## 本地大模型
 
@@ -124,6 +127,7 @@
 - [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) — 开源团队工作台，一个智能体执行、另一个验收，最终由人确认；MIT，公开测试。
 - [heydamir/unslop](https://github.com/heydamir/unslop) — 给 Claude Code、Codex 和 Antigravity 用的技能，把带有明显 AI 痕迹的界面改成更有设计方向的样子；CC BY 4.0。
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) — 在本机录麦克风和通话声音、本地转写和写纪要的开源会议笔记工具，不必让机器人进会；MIT。
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — Obsidian 官方维护的 Agent Skills，让编程助手编写和编辑双链笔记、Bases 和画布；MIT。
 
 ---
 
@@ -213,5 +217,7 @@
 今日（2026-11-27）增补 stablyai/orca（编程助手）与 heydamir/unslop（效率工具），并补入昨日已写好但未提交的 n8n-io/nod 与 mdiri-ai/SoduWork。星数以北京时间 2026-11-27 约 07:20 GitHub API 为准：Orca 140,315，Unslop 22,197；Nod 与 SoduWork 仍用 11-26 07:05 的数字。历史表中其余行的星数仍以原先核查日为准。
 
 今日（2026-11-29）增补 FrigadeHQ/yogurt（效率工具）与 DIYgod/pinky（编程助手），并补入 11-28 已写好但因 9 点批次未跑而未提交的 heygen-com/hyperframes（图像 / 视频）与 langchain-ai/deepagents（Agent 框架）。星数以北京时间 2026-11-29 约 09:05 GitHub API 为准：Yogurt 3,835，Pinky 2,869，HyperFrames 92,108，Deep Agents 31,659。清单正文不写入星数。历史表中其余行的星数仍以原先核查日为准。
+
+今日（2026-12-01）增补 obsidianmd/obsidian-skills（效率工具）与 ag-ui-protocol/ag-ui（Agent 框架），并补入 11-30 已写好但因 9 点批次未跑而未提交的 HKUDS/CLI-Anything 与 milind-soni/OpenMausBot（编程助手）。星数以北京时间 2026-12-01 约 09:05 GitHub API 为准：Obsidian Skills 55,349，AG-UI 22,280；OpenMausBot 29,374（同日稍后再次查询）。CLI-Anything 因接口限额未能在 9 点刷新，仍用 11-30 上午的 68,143。清单正文不写入星数。历史表中其余行的星数仍以原先核查日为准。品牌词保持「财宝ai资讯」。
 
 更多每日 AI 资讯见「财宝ai资讯（AI直冲）」：https://www.aizc.club/blog
