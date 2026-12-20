@@ -117,6 +117,7 @@
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) — 可自托管的工作流自动化平台，已内置不少 AI 相关能力。
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) — 面向 Ollama 和 OpenAI 兼容接口的友好 Web 界面。
 - [lobehub/lobehub](https://github.com/lobehub/lobehub) — LobeHub 桌面/协作向 AI 工作区。查询 `lobehub/lobe-chat` 时接口返回此仓库，说明项目已迁到新名。
+- [Garyxie-ing/chattable](https://github.com/Garyxie-ing/chattable) — 把多个 AI 拉上同一张桌子的开源多 AI 群聊圆桌，支持自定义席位、双语角色库与在线演示，MIT。
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) — 聚合多种模型与智能体的桌面 AI 工作区（Cherry Studio）。
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) — 把 Office 文档、PDF 等转换成 Markdown 的 Python 工具。
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 把网页转成可供 LLM 使用的结构化数据。
