@@ -55,6 +55,7 @@
 - [DIYgod/pinky](https://github.com/DIYgod/pinky) — 在人在回路的前提下，让编程代理操作你自己的 iPhone 或安卓手机；Apache-2.0。
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — 把现有软件包成可供智能体调用的命令行，并提供 CLI-Hub 注册表；Apache-2.0。
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — 用本机已有的 Claude、Codex 或 Grok 命令行，在本地聊天界面里管理一队代理；Apache-2.0。
+- [ReMynd](https://remyndai.com) — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## Agent 框架
 
