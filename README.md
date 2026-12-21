@@ -118,6 +118,7 @@
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) — 面向 Ollama 和 OpenAI 兼容接口的友好 Web 界面。
 - [lobehub/lobehub](https://github.com/lobehub/lobehub) — LobeHub 桌面/协作向 AI 工作区。查询 `lobehub/lobe-chat` 时接口返回此仓库，说明项目已迁到新名。
 - [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) — 聚合多种模型与智能体的桌面 AI 工作区（Cherry Studio）。
+- [ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel) — 开源自托管 AI API 网关 / Token 中转站系统，Go + React，MIT 协议；兼容 OpenAI 与 Anthropic 并支持跨协议转换，提供多上游密钥池与自动故障转移、限流和预付费按量计费。
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) — 把 Office 文档、PDF 等转换成 Markdown 的 Python 工具。
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 把网页转成可供 LLM 使用的结构化数据。
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) — 面向 AI 的网页抓取与内容提取工具。
